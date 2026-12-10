@@ -1,0 +1,14 @@
+[
+    {
+        "id_region": 1,
+        "region": "Andina"
+    },
+    {
+        "id_region": 2,
+        "region": "Caribe"
+    },
+    {
+        "id_region": 3,
+        "region": "Pacífica"
+    }
+]
